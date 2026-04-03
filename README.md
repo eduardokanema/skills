@@ -1,0 +1,66 @@
+# Eduardo Kanema's Agent Skills
+
+Personal collection of agent skills for AI coding agents.
+
+Supports **OpenCode**, **Claude Code**, **Codex**, **Cursor**, and [41+ more agents](https://github.com/vercel-labs/skills#supported-agents).
+
+## Install
+
+```bash
+npx skills add eduardokanema/skills
+```
+
+### List Available Skills
+
+```bash
+npx skills add eduardokanema/skills --list
+```
+
+### Install Specific Skills
+
+```bash
+npx skills add eduardokanema/skills --skill plan-review-adversarial
+npx skills add eduardokanema/skills --skill skill-evolver --skill task-evolver
+```
+
+### Install All Skills
+
+```bash
+npx skills add eduardokanema/skills --all
+```
+
+## Available Skills
+
+### plan-review-adversarial
+
+Spawn two expert adversary agents to independently critique a plan from different angles, then negotiate to consensus on improvements.
+
+**Use when:** You want adversarial review of a plan before execution, or mention "grill me", "review plan adversarially", "stress-test plan".
+
+### skill-evolver
+
+Autonomously improve any skill, prompt, or system through hypothesis-driven experimentation: generate theories, run controlled tests, merge winners, iterate until convergence.
+
+**Use when:** "improve this skill", "optimize this prompt", "experiment", "A/B test", "evolve".
+
+### skill-tracker
+
+Track skill usage patterns to enable data-driven skill improvements. Opt-in tracking that logs minimal metadata to a central usage log for the skill-evolver to analyze.
+
+**Use when:** You want to collect usage data on skill invocations for later analysis and optimization.
+
+### task-evolver
+
+Autonomously optimize any task through hypothesis-driven experimentation: generate theories, run controlled tests, merge winners, iterate until convergence. Works for code, prompts, systems, processes — anything measurable.
+
+**Use when:** "Optimize this", "Find a better way", "Make this faster/cheaper/better", "Experiment with approaches".
+
+### task-supervisor
+
+Supervise task execution by planning sub-tasks, detecting write collisions, routing to cost-effective models, monitoring agents, and reviewing results until completion.
+
+**Use when:** Multi-part features, parallel tasks, or tasks mentioning "plan", "delegate", "supervise".
+
+## License
+
+MIT

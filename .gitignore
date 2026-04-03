@@ -1,0 +1,11 @@
+.DS_Store
+*.bak
+*.T[0-9]*
+.usage-log*
+__pycache__
+.venv
+*.pyc
+*.pyo
+*.tmp
+*.log
+node_modules/
