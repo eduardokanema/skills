@@ -20,6 +20,7 @@ npx skills add eduardokanema/skills --list
 
 ```bash
 npx skills add eduardokanema/skills --skill plan-review-adversarial
+npx skills add eduardokanema/skills --skill integration-tdd
 npx skills add eduardokanema/skills --skill skill-evolver --skill task-evolver
 ```
 
@@ -36,6 +37,12 @@ npx skills add eduardokanema/skills --all
 Spawn two expert adversary agents to independently critique a plan from different angles, then negotiate to consensus on improvements.
 
 **Use when:** You want adversarial review of a plan before execution, or mention "grill me", "review plan adversarially", "stress-test plan".
+
+### integration-tdd
+
+Build integrations with external APIs or services using a disciplined TDD loop: research docs and auth, probe real endpoints to capture exact request/response shapes, write fixture-backed integration tests, implement the code until tests pass, then verify against the live endpoint.
+
+**Use when:** You need to integrate a new API, add an integration layer, implement a connector, or build a client for an external service.
 
 ### skill-evolver
 
