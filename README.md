@@ -21,6 +21,7 @@ npx skills add eduardokanema/skills --list
 ```bash
 npx skills add eduardokanema/skills --skill plan-review-adversarial
 npx skills add eduardokanema/skills --skill integration-tdd
+npx skills add eduardokanema/skills --skill retrospective
 npx skills add eduardokanema/skills --skill skill-evolver --skill task-evolver
 ```
 
@@ -43,6 +44,12 @@ Spawn two expert adversary agents to independently critique a plan from differen
 Build integrations with external APIs or services using a disciplined TDD loop: research docs and auth, probe real endpoints to capture exact request/response shapes, write fixture-backed integration tests, implement the code until tests pass, then verify against the live endpoint.
 
 **Use when:** You need to integrate a new API, add an integration layer, implement a connector, or build a client for an external service.
+
+### retrospective
+
+Create an evidence-grounded retrospective for a completed coding or agent session and save it under `.spec/repospectives/<date>-<slug>.md`.
+
+**Use when:** You want `/retrospective`, a retro, session review, post-mortem, lessons learned, what went well or wrong, or concrete improvement actions.
 
 ### skill-evolver
 
