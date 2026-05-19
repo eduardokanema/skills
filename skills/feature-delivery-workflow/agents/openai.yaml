@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feature Delivery Workflow"
+  short_description: "Reflect, define criteria, build with TDD."
+  default_prompt: "Use $feature-delivery-workflow to implement this change with prompt reflection, acceptance criteria, and TDD."
