@@ -21,6 +21,7 @@ npx skills add eduardokanema/skills --list
 ```bash
 npx skills add eduardokanema/skills --skill plan-review-adversarial
 npx skills add eduardokanema/skills --skill integration-tdd
+npx skills add eduardokanema/skills --skill reproduce-first
 npx skills add eduardokanema/skills --skill retrospective
 npx skills add eduardokanema/skills --skill skill-evolver --skill task-evolver
 ```
@@ -44,6 +45,12 @@ Spawn two expert adversary agents to independently critique a plan from differen
 Build integrations with external APIs or services using a disciplined TDD loop: research docs and auth, probe real endpoints to capture exact request/response shapes, write fixture-backed integration tests, implement the code until tests pass, then verify against the live endpoint.
 
 **Use when:** You need to integrate a new API, add an integration layer, implement a connector, or build a client for an external service.
+
+### reproduce-first
+
+Debugging discipline: reproduce the reported bug, ideally as a failing test, before proposing or applying any fix.
+
+**Use when:** The user reports a bug, unexpected behavior, error, crash, regression, or asks why something is broken, not working, or wrong.
 
 ### retrospective
 
