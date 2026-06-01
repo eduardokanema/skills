@@ -4,7 +4,6 @@
 from __future__ import annotations
 
 import json
-import re
 from pathlib import Path
 
 
@@ -43,16 +42,16 @@ def main() -> int:
     checks: list[dict[str, object]] = []
 
     checks.append(test(
-        "portable_not_codex_specific",
-        has_all(skill, ["Codex", "Claude", "portable"]) and "codex-specific" in skill.lower(),
+        "portable_runtime_focused",
+        "portable skill" in skill.lower() and "codex-specific" not in skill.lower(),
     ))
     checks.append(test(
         "founder_gate_before_research",
-        line_number(skill, "Run the founder/company reality gate first") < line_number(skill, "Browse for current facts"),
+        line_number(skill, "Run the founder/company reality gate before") < line_number(skill, "Browse for current facts"),
     ))
     checks.append(test(
         "no_default_landing_page",
-        has_all(skill, ["Do not recommend a landing page by default", "Landing pages are only valid"]),
+        has_all(skill, ["Do not recommend a landing page by default", "low-risk, reachable, testable offers"]),
     ))
     checks.append(test(
         "track_classification_complete",
@@ -69,13 +68,15 @@ def main() -> int:
         "specialist_hard_gate",
         has_all(regulated, ["licensed", "insurance", "claims", "forbidden", "no-go"]),
     ))
+    evolution_text = read("evolution/theories.json") + read("scripts/evolve_variants.py")
     checks.append(test(
-        "skill_evolver_creation_ready",
-        has_all(skill, ["skill-evolver", "field failures", "theories", "eval/business_idea_validation_eval.py"]),
+        "evolver_support_outside_main_skill",
+        has_all(evolution_text, ["skill-evolver", "theories", "business_idea_validation_eval.py"])
+        and "skill-evolver" not in skill.lower(),
     ))
     checks.append(test(
-        "single_vs_multi_skill_validated",
-        has_all(skill, ["Start as one modular skill", "Split only if evaluation", "venture-reality-gate"]),
+        "main_skill_has_no_split_guidance",
+        "split only if" not in skill.lower() and "venture-reality-gate" not in skill.lower(),
     ))
     checks.append(test(
         "investor_grade_methods",
@@ -114,8 +115,8 @@ def main() -> int:
         has_all(skill + gates, ["marketplace", "supply", "demand", "liquidity"]),
     ))
     checks.append(test(
-        "avoid_generic_coaching",
-        "generic coaching advice" in skill.lower() and "no-go" in skill.lower(),
+        "focused_and_realistic",
+        has_all(skill, ["no-go", "missing evidence", "non-software costs"]),
     ))
 
     passed = sum(1 for check in checks if check["passed"])
