@@ -8,6 +8,7 @@ Each skill is a directory under `skills/` containing a `SKILL.md` file with YAML
 
 ```
 skills/
+├── business-idea-validation/
 ├── plan-review-adversarial/
 ├── skill-evolver/
 ├── skill-tracker/

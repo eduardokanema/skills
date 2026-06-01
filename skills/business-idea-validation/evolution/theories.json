@@ -1,0 +1,47 @@
+[
+  {
+    "id": "T01",
+    "name": "field-failure-loop",
+    "category": "robustness",
+    "description": "Make field failures first-class evolution inputs.",
+    "hypothesis": "Explicit field-failure capture will improve future reliability after real research runs.",
+    "priority": "high",
+    "files_to_modify": ["SKILL.md"]
+  },
+  {
+    "id": "T02",
+    "name": "strict-founder-gate",
+    "category": "logic",
+    "description": "Keep founder/company feasibility before external research.",
+    "hypothesis": "Upfront feasibility routing prevents wasted deep research on non-executable ideas.",
+    "priority": "high",
+    "files_to_modify": ["SKILL.md", "references/00-founder-reality-gate.md"]
+  },
+  {
+    "id": "T03",
+    "name": "split-decision-gate",
+    "category": "architecture",
+    "description": "Validate whether one modular skill or multiple specialized skills performs better.",
+    "hypothesis": "Explicit split criteria prevents premature fragmentation while preserving modularity.",
+    "priority": "high",
+    "files_to_modify": ["SKILL.md"]
+  },
+  {
+    "id": "T04",
+    "name": "regulated-venture-branch",
+    "category": "edge-cases",
+    "description": "Require a specialist branch for regulated and high-trust ventures.",
+    "hypothesis": "Specialist-heavy ideas need a different route than ordinary SaaS validation.",
+    "priority": "high",
+    "files_to_modify": ["references/05-regulated-specialist-ventures.md"]
+  },
+  {
+    "id": "T05",
+    "name": "memo-decision-completeness",
+    "category": "output",
+    "description": "Ensure final memo includes explicit decision, risks, validation plan, and recommendation.",
+    "hypothesis": "A decision-complete memo reduces vague conditional-go conclusions.",
+    "priority": "medium",
+    "files_to_modify": ["references/04-output-templates.md"]
+  }
+]

@@ -19,6 +19,7 @@ npx skills add eduardokanema/skills --list
 ### Install Specific Skills
 
 ```bash
+npx skills add eduardokanema/skills --skill business-idea-validation
 npx skills add eduardokanema/skills --skill plan-review-adversarial
 npx skills add eduardokanema/skills --skill integration-tdd
 npx skills add eduardokanema/skills --skill reproduce-first
@@ -33,6 +34,12 @@ npx skills add eduardokanema/skills --all
 ```
 
 ## Available Skills
+
+### business-idea-validation
+
+Run realistic startup and business idea validation before recommending research, landing pages, specialist diligence, MVPs, capital spend, or no-go decisions.
+
+**Use when:** You need to validate a startup idea, business concept, regulated venture, market opportunity, go/no-go decision, or founder/company feasibility before building.
 
 ### plan-review-adversarial
 
