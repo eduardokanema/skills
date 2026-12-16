@@ -24,6 +24,8 @@ npx skills add eduardokanema/skills --skill plan-review-adversarial
 npx skills add eduardokanema/skills --skill integration-tdd
 npx skills add eduardokanema/skills --skill reproduce-first
 npx skills add eduardokanema/skills --skill retrospective
+npx skills add eduardokanema/skills --skill human-language
+npx skills add eduardokanema/skills --skill watch-change
 npx skills add eduardokanema/skills --skill skill-evolver --skill task-evolver
 ```
 
@@ -88,6 +90,18 @@ Autonomously optimize any task through hypothesis-driven experimentation: genera
 Supervise task execution by planning sub-tasks, detecting write collisions, routing to cost-effective models, monitoring agents, and reviewing results until completion.
 
 **Use when:** Multi-part features, parallel tasks, or tasks mentioning "plan", "delegate", "supervise".
+
+### human-language
+
+Make a work email or chat message read as typed by a busy person, not generated: random habits, sentences borrowed from a private bank of the person's own sent mail, an overlap check against the notes, and a cold read by a fresh subagent.
+
+**Use when:** Drafting an email, Teams or Slack message someone will send under their own name, or asked "make it sound human" / "does this sound like AI".
+
+### watch-change
+
+Watch a change after it lands at checkpoints (1h, 3h, 12h by default), polling a per-change check every 10 minutes. On an issue, fix it test first and restart the schedule, up to three restarts.
+
+**Use when:** You shipped a job, deploy or automation change whose failures only show up over time, or asked to "monitor this overnight" / "soak this".
 
 ## License
 
