@@ -56,9 +56,9 @@ Build integrations with external APIs or services using a disciplined TDD loop: 
 
 ### reproduce-first
 
-Debugging discipline: reproduce the reported bug, ideally as a failing test, before proposing or applying any fix.
+Proof-first debugging: reproduce the problem (a failing test, a failing command, or a measurement that ties the symptom to its cause) before proposing a fix or filing a bug. Covers code, infrastructure, cloud, data, cost and performance problems.
 
-**Use when:** The user reports a bug, unexpected behavior, error, crash, regression, or asks why something is broken, not working, or wrong.
+**Use when:** The user reports a bug, error, incident, alert, cost spike, performance drop, or config or permission failure, or wants to confirm an issue before raising a ticket.
 
 ### retrospective
 
