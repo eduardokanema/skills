@@ -26,7 +26,6 @@ npx skills add eduardokanema/skills --skill reproduce-first
 npx skills add eduardokanema/skills --skill retrospective
 npx skills add eduardokanema/skills --skill human-language
 npx skills add eduardokanema/skills --skill watch-change
-npx skills add eduardokanema/skills --skill skill-evolver --skill task-evolver
 ```
 
 ### Install All Skills
@@ -66,30 +65,6 @@ Debugging discipline: reproduce the reported bug, ideally as a failing test, bef
 Create an evidence-grounded retrospective for a completed coding or agent session and save it under `.spec/repospectives/<date>-<slug>.md`.
 
 **Use when:** You want `/retrospective`, a retro, session review, post-mortem, lessons learned, what went well or wrong, or concrete improvement actions.
-
-### skill-evolver
-
-Autonomously improve any skill, prompt, or system through hypothesis-driven experimentation: generate theories, run controlled tests, merge winners, iterate until convergence.
-
-**Use when:** "improve this skill", "optimize this prompt", "experiment", "A/B test", "evolve".
-
-### skill-tracker
-
-Track skill usage patterns to enable data-driven skill improvements. Opt-in tracking that logs minimal metadata to a central usage log for the skill-evolver to analyze.
-
-**Use when:** You want to collect usage data on skill invocations for later analysis and optimization.
-
-### task-evolver
-
-Autonomously optimize any task through hypothesis-driven experimentation: generate theories, run controlled tests, merge winners, iterate until convergence. Works for code, prompts, systems, processes — anything measurable.
-
-**Use when:** "Optimize this", "Find a better way", "Make this faster/cheaper/better", "Experiment with approaches".
-
-### task-supervisor
-
-Supervise task execution by planning sub-tasks, detecting write collisions, routing to cost-effective models, monitoring agents, and reviewing results until completion.
-
-**Use when:** Multi-part features, parallel tasks, or tasks mentioning "plan", "delegate", "supervise".
 
 ### human-language
 

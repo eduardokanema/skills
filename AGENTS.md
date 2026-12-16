@@ -10,11 +10,10 @@ Each skill is a directory under `skills/` containing a `SKILL.md` file with YAML
 skills/
 ├── business-idea-validation/
 ├── human-language/
+├── integration-tdd/
 ├── plan-review-adversarial/
-├── skill-evolver/
-├── skill-tracker/
-├── task-evolver/
-├── task-supervisor/
+├── reproduce-first/
+├── retrospective/
 └── watch-change/
 ```
 
